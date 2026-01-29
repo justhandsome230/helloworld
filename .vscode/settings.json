@@ -1,0 +1,15 @@
+{
+  "files.associations": {
+    "*.view.xml": "xml",
+    "*.fragment.xml": "xml"
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/node_modules/**/tsconfig.json": true
+  },
+  "files.exclude": {
+    "**/node_modules/**/tsconfig.json": true
+  },
+  "xml.validate": true,
+  "editor.defaultFormatter": "redhat.vscode-xml"
+}
