@@ -1,0 +1,4 @@
+_schema-version: "3.1"
+ID: my.namespace.helloworld
+version: 0.0.1
+modules: []
